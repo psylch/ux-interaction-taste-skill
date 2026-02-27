@@ -1,0 +1,14 @@
+{
+  "name": "psylch-ux-interaction-taste-skill",
+  "owner": {
+    "name": "psylch"
+  },
+  "plugins": [
+    {
+      "name": "ux-interaction-taste",
+      "description": "Review and audit the interaction quality and UX of web applications. Evaluates states coverage, interaction feedback, keyboard accessibility, form UX, responsive behavior, error recovery, and loading experience. Use when: 'review UX', 'check interaction quality', 'audit UX', '走查交互', '检查用户体验', '交互体验怎么样', 'UX review', 'interaction audit'.",
+      "version": "0.1.0",
+      "source": "./"
+    }
+  ]
+}
